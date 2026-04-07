@@ -20,7 +20,7 @@
                 </div>
             </a>
             
-            <button class="mobile-menu-btn" style="background: none; border: none; color: white; font-size: 1.5rem; display: none;">
+            <button class="mobile-menu-btn" id="mobile-menu-btn" aria-label="Open navigation menu">
                 <i class="fas fa-bars"></i>
             </button>
 
@@ -40,8 +40,8 @@
     </header>
 
     <!-- Hero Section (Matches Image 1) -->
-    <section class="hero" style="background-image: url('https://images.unsplash.com/photo-1581094288338-2314dddb7ece?ixlib=rb-4.0.3&auto=format&fit=crop&w=2500&q=80');">
-        <div class="hero-overlay"></div>
+    <section class="hero" style="background-image: url('images/hero-bg.jpg'); background-position: center center;">
+        <div class="hero-overlay" style="background: linear-gradient(110deg, rgba(16,25,32,0.92) 0%, rgba(16,25,32,0.65) 45%, rgba(0,0,0,0.80) 100%);"></div>
         
         <!-- Giant Faded Logo -->
         <svg class="hero-giant-logo" viewBox="0 0 100 100" fill="none" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="xMaxYMid slice">
@@ -162,32 +162,36 @@
             <p style="color: #666; font-size: 1.15rem; line-height: 1.8; max-width: 900px; margin: 0 auto 4rem auto;">At Ceylon Ilmenite, we are dedicated to the advanced extraction and processing of heavy minerals. Our focus on sustainability and technological innovation ensures that we deliver the highest quality products while minimizing environmental impact. Discover how we utilize state of the art technologies and practices to achieve excellence in mineral production.</p>
             
             <div class="process-cards">
+                <!-- HMC Extraction: sand mining / spiral concentrator operation -->
                 <div class="process-card">
-                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1621504450181-5d356f61d307?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1578662996442-48f60103fc96?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-position: center;"></div>
                     <div class="process-card-body">
                         <h4 style="color: var(--color-primary); font-size: 1.3rem; margin-bottom: 0.8rem;">HMC Extraction</h4>
                         <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Heavy Minerals Concentrate is extracted using advanced spiral concentrators. This process ensures the highest concentration and efficiency, contributing to sustainable practices in mineral extraction.</p>
                     </div>
                 </div>
                 
+                <!-- Ilmenite Processing: dark black metallic mineral sands -->
                 <div class="process-card">
-                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1581092334651-ddf26d9a09d0?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); filter: grayscale(100%) contrast(1.2);"></div>
+                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1618944847828-82e943c3bdb7?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-position: center;"></div>
                     <div class="process-card-body">
                         <h4 style="color: var(--color-primary); font-size: 1.3rem; margin-bottom: 0.8rem;">Ilmenite Processing</h4>
                         <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Ilmenite, a titanium-iron oxide mineral, is separated from HMC using high-tech Minerals Separation Plant. This process ensures the highest purity and efficiency, contributing to sustainable output.</p>
                     </div>
                 </div>
                 
+                <!-- Zircon Processing: white ceramic / crystal mineral material -->
                 <div class="process-card">
-                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1504917595217-d4dc5ebe6122?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80');"></div>
+                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1615486511262-c7a253b87fb4?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-position: center;"></div>
                     <div class="process-card-body">
                         <h4 style="color: var(--color-primary); font-size: 1.3rem; margin-bottom: 0.8rem;">Zircon Processing</h4>
                         <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Zircon, known for its high melting point and resistance to corrosion, is processed to produce zircon flour and enriched zirconium products. Zircon is separated from HMC using high-tech Minerals processing.</p>
                     </div>
                 </div>
                 
+                <!-- Rutile Refinement: titanium / metallic industrial processing -->
                 <div class="process-card">
-                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1621503790575-b6d80bb1af3d?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); filter: sepia(0.6) hue-rotate(-30deg);"></div>
+                    <div class="process-card-img" style="background-image: url('https://images.unsplash.com/photo-1565193566173-7a0ee3dbe261?ixlib=rb-4.0.3&auto=format&fit=crop&w=600&q=80'); background-position: center;"></div>
                     <div class="process-card-body">
                         <h4 style="color: var(--color-primary); font-size: 1.3rem; margin-bottom: 0.8rem;">Rutile Refinement</h4>
                         <p style="color: #666; line-height: 1.6; font-size: 0.95rem;">Rutile, a primary source of titanium, is refined to produce high-quality titanium products. Rutile is separated from HMC using high-tech Minerals Separation Plant. This process ensures the highest purity.</p>

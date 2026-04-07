@@ -1,7 +1,7 @@
 document.addEventListener('DOMContentLoaded', () => {
-    // Header Scroll Effect
+    /* ── Header Scroll Effect ── */
     const header = document.querySelector('header');
-    
+
     window.addEventListener('scroll', () => {
         if (window.scrollY > 50) {
             header.classList.add('scrolled');
@@ -10,30 +10,54 @@ document.addEventListener('DOMContentLoaded', () => {
         }
     });
 
-    // Mobile Menu Toggle
+    /* ── Mobile Menu ── */
     const mobileMenuBtn = document.querySelector('.mobile-menu-btn');
-    const navLinks = document.querySelector('.nav-links');
+    const navLinks      = document.querySelector('.nav-links');
 
-    if (mobileMenuBtn) {
-        mobileMenuBtn.addEventListener('click', () => {
-            navLinks.classList.toggle('active');
-            const icon = mobileMenuBtn.querySelector('i');
-            if (navLinks.classList.contains('active')) {
-                icon.classList.replace('fa-bars', 'fa-times');
-            } else {
-                icon.classList.replace('fa-times', 'fa-bars');
-            }
+    function openMenu() {
+        navLinks.classList.add('active');
+        document.body.style.overflow = 'hidden';
+        const icon = mobileMenuBtn.querySelector('i');
+        if (icon) icon.classList.replace('fa-bars', 'fa-times');
+    }
+
+    function closeMenu() {
+        navLinks.classList.remove('active');
+        document.body.style.overflow = '';
+        const icon = mobileMenuBtn.querySelector('i');
+        if (icon) icon.classList.replace('fa-times', 'fa-bars');
+    }
+
+    if (mobileMenuBtn && navLinks) {
+        mobileMenuBtn.addEventListener('click', (e) => {
+            e.stopPropagation();
+            navLinks.classList.contains('active') ? closeMenu() : openMenu();
+        });
+
+        /* Close menu when any nav link is tapped */
+        navLinks.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                if (window.innerWidth <= 768) closeMenu();
+            });
+        });
+
+        /* Close menu when clicking outside (on the dark overlay) */
+        navLinks.addEventListener('click', (e) => {
+            if (e.target === navLinks) closeMenu();
+        });
+
+        /* Close menu on resize to desktop */
+        window.addEventListener('resize', () => {
+            if (window.innerWidth > 768) closeMenu();
         });
     }
 
-    // Set active nav link
+    /* ── Active Nav Link ── */
     const currentPath = window.location.pathname.split('/').pop() || 'index.html';
-    const navItems = document.querySelectorAll('.nav-links a');
-    
-    navItems.forEach(item => {
-        const href = item.getAttribute('href');
-        if (href === currentPath) {
+    document.querySelectorAll('.nav-links a').forEach(item => {
+        if (item.getAttribute('href') === currentPath) {
             item.classList.add('active');
         }
     });
 });
+
